@@ -4621,6 +4621,421 @@
           ]
         }
       ]
+    },
+    {
+      "id": "flicker_and_the_wolves_at_the_end_of_blue_hour",
+      "title": "Flicker And The Wolves At The End Of Blue Hour",
+      "description": "At the very last moment of blue hour, Flicker, the wandering red fox, moves through a winter forest where patches of snow rest upon dark green moss and the empty branches seem to dance against a partly cloudy sky. A thin new crescent moon appears between the branches, giving almost no light to the forest floor. Suddenly, Flicker encounters a group of wolves standing among the trees, their dark silhouettes nearly indistinguishable from the shadows. Nobody moves, and nobody knows whether this meeting will end in curiosity, recognition, pursuit, or violence. The silence becomes almost unbearable, yet beneath the fear there is something ancient and strangely beautiful about these creatures sharing the same cold forest. Flicker listens to his own heartbeat, watching the wolves without turning away, while the last blue light disappears and the story refuses to reveal what happens next.",
+      "scenes": [
+        {
+          "id": "flicker_and_the_wolves_at_the_end_of_blue_hour/track_01_batch_story/b68057ae9f9e240c",
+          "title": "Track 01 Batch Story",
+          "order": 1,
+          "prompt": "At the very last moment of blue hour, Flicker, the wandering red fox, moves through a winter forest where patches of snow rest upon dark green moss and the empty branches seem to dance against a partly cloudy sky. A thin new crescent moon appears between the branches, giving almost no light to the forest floor. Suddenly, Flicker encounters a group of wolves standing among the trees, their dark silhouettes nearly indistinguishable from the shadows. Nobody moves, and nobody knows whether this meeting will end in curiosity, recognition, pursuit, or violence. The silence becomes almost unbearable, yet beneath the fear there is something ancient and strangely beautiful about these creatures sharing the same cold forest. Flicker listens to his own heartbeat, watching the wolves without turning away, while the last blue light disappears and the story refuses to reveal what happens next.",
+          "recordings": [
+            {
+              "id": "studio_batch_31dc58449ede4ab9/track_01_batch_story/1/daa0953c-0362-0369-feac-2d8748005c57.flac",
+              "model": "ACE-Step 1.5 · Turbo",
+              "generation_turn": 1,
+              "notebook": "asopozala/mushroom-house-ace-step-music-studio",
+              "route": "turbo",
+              "batch_size": 3,
+              "timestamp": 1797508338.005663,
+              "audio": {
+                "format": "flac",
+                "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-thursday/main/studio_batch_31dc58449ede4ab9/track_01_batch_story/variation_01/daa0953c-0362-0369-feac-2d8748005c57.flac"
+              },
+              "downloads": [
+                {
+                  "format": "flac",
+                  "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-thursday/main/studio_batch_31dc58449ede4ab9/track_01_batch_story/variation_01/daa0953c-0362-0369-feac-2d8748005c57.flac"
+                }
+              ],
+              "filename": "daa0953c-0362-0369-feac-2d8748005c57"
+            },
+            {
+              "id": "studio_batch_31dc58449ede4ab9/track_01_batch_story/1/38af7d1f-88be-21c8-8740-cfd0c48fc491.flac",
+              "model": "ACE-Step 1.5 · Turbo",
+              "generation_turn": 1,
+              "notebook": "asopozala/mushroom-house-ace-step-music-studio",
+              "route": "turbo",
+              "batch_size": 3,
+              "timestamp": 1797508338.005663,
+              "audio": {
+                "format": "flac",
+                "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-thursday/main/studio_batch_31dc58449ede4ab9/track_01_batch_story/variation_01/38af7d1f-88be-21c8-8740-cfd0c48fc491.flac"
+              },
+              "downloads": [
+                {
+                  "format": "flac",
+                  "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-thursday/main/studio_batch_31dc58449ede4ab9/track_01_batch_story/variation_01/38af7d1f-88be-21c8-8740-cfd0c48fc491.flac"
+                }
+              ],
+              "filename": "38af7d1f-88be-21c8-8740-cfd0c48fc491"
+            },
+            {
+              "id": "studio_batch_31dc58449ede4ab9/track_01_batch_story/1/5f48c014-ff76-37a8-ad0d-68bd7fba3273.flac",
+              "model": "ACE-Step 1.5 · Turbo",
+              "generation_turn": 1,
+              "notebook": "asopozala/mushroom-house-ace-step-music-studio",
+              "route": "turbo",
+              "batch_size": 3,
+              "timestamp": 1797508338.005663,
+              "audio": {
+                "format": "flac",
+                "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-thursday/main/studio_batch_31dc58449ede4ab9/track_01_batch_story/variation_01/5f48c014-ff76-37a8-ad0d-68bd7fba3273.flac"
+              },
+              "downloads": [
+                {
+                  "format": "flac",
+                  "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-thursday/main/studio_batch_31dc58449ede4ab9/track_01_batch_story/variation_01/5f48c014-ff76-37a8-ad0d-68bd7fba3273.flac"
+                }
+              ],
+              "filename": "5f48c014-ff76-37a8-ad0d-68bd7fba3273"
+            }
+          ]
+        },
+        {
+          "id": "flicker_and_the_wolves_at_the_end_of_blue_hour/track_02_the_last_blue_light_between_the_branches/11d789e76d8f145d",
+          "title": "Track 02 The Last Blue Light Between The Branches",
+          "order": 2,
+          "prompt": "Dark cinematic ambient orchestral instrumental, 58 BPM, deep sustained cellos, muted violas, low analog synthesizer drones and distant violin harmonics. Slow descending three-note motif, suspended minor harmonies, subtle dissonant intervals, gradual darkening textures, spacious forest-like reverberation, no drums, no vocals.",
+          "recordings": [
+            {
+              "id": "studio_batch_31dc58449ede4ab9/track_02_the_last_blue_light_between_the_branches/1/94204518-3640-11bd-3b74-d19de900f83f.flac",
+              "model": "ACE-Step 1.5 · Turbo",
+              "generation_turn": 1,
+              "notebook": "asopozala/mushroom-house-ace-step-music-studio",
+              "route": "turbo",
+              "batch_size": 3,
+              "timestamp": 1797508338.005663,
+              "audio": {
+                "format": "flac",
+                "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-thursday/main/studio_batch_31dc58449ede4ab9/track_02_the_last_blue_light_between_the_branches/variation_01/94204518-3640-11bd-3b74-d19de900f83f.flac"
+              },
+              "downloads": [
+                {
+                  "format": "flac",
+                  "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-thursday/main/studio_batch_31dc58449ede4ab9/track_02_the_last_blue_light_between_the_branches/variation_01/94204518-3640-11bd-3b74-d19de900f83f.flac"
+                }
+              ],
+              "filename": "94204518-3640-11bd-3b74-d19de900f83f"
+            },
+            {
+              "id": "studio_batch_31dc58449ede4ab9/track_02_the_last_blue_light_between_the_branches/1/d22d0c8d-8bb4-3388-fb4e-6093439333ca.flac",
+              "model": "ACE-Step 1.5 · Turbo",
+              "generation_turn": 1,
+              "notebook": "asopozala/mushroom-house-ace-step-music-studio",
+              "route": "turbo",
+              "batch_size": 3,
+              "timestamp": 1797508338.005663,
+              "audio": {
+                "format": "flac",
+                "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-thursday/main/studio_batch_31dc58449ede4ab9/track_02_the_last_blue_light_between_the_branches/variation_01/d22d0c8d-8bb4-3388-fb4e-6093439333ca.flac"
+              },
+              "downloads": [
+                {
+                  "format": "flac",
+                  "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-thursday/main/studio_batch_31dc58449ede4ab9/track_02_the_last_blue_light_between_the_branches/variation_01/d22d0c8d-8bb4-3388-fb4e-6093439333ca.flac"
+                }
+              ],
+              "filename": "d22d0c8d-8bb4-3388-fb4e-6093439333ca"
+            },
+            {
+              "id": "studio_batch_31dc58449ede4ab9/track_02_the_last_blue_light_between_the_branches/1/fb1ddab7-7fb7-4d2a-1c36-855ceb266d64.flac",
+              "model": "ACE-Step 1.5 · Turbo",
+              "generation_turn": 1,
+              "notebook": "asopozala/mushroom-house-ace-step-music-studio",
+              "route": "turbo",
+              "batch_size": 3,
+              "timestamp": 1797508338.005663,
+              "audio": {
+                "format": "flac",
+                "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-thursday/main/studio_batch_31dc58449ede4ab9/track_02_the_last_blue_light_between_the_branches/variation_01/fb1ddab7-7fb7-4d2a-1c36-855ceb266d64.flac"
+              },
+              "downloads": [
+                {
+                  "format": "flac",
+                  "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-thursday/main/studio_batch_31dc58449ede4ab9/track_02_the_last_blue_light_between_the_branches/variation_01/fb1ddab7-7fb7-4d2a-1c36-855ceb266d64.flac"
+                }
+              ],
+              "filename": "fb1ddab7-7fb7-4d2a-1c36-855ceb266d64"
+            }
+          ]
+        },
+        {
+          "id": "flicker_and_the_wolves_at_the_end_of_blue_hour/track_03_the_wolves_appear_without_a_sound/f13a9e684eabb21a",
+          "title": "Track 03 The Wolves Appear Without A Sound",
+          "order": 3,
+          "prompt": "Psychological suspense film score instrumental, 64 BPM, low contrabass strings, deep bass clarinet, muted French horns and resonant synthesizer drones. Sparse descending melodic fragments, slowly accumulating dissonant harmonies, quiet tremolo textures, controlled gradual crescendo, almost imperceptible low pulses, no loud percussion, no vocals.",
+          "recordings": [
+            {
+              "id": "studio_batch_31dc58449ede4ab9/track_03_the_wolves_appear_without_a_sound/1/da0158c9-fab9-9ce6-809f-521f7c70a9a9.flac",
+              "model": "ACE-Step 1.5 · Turbo",
+              "generation_turn": 1,
+              "notebook": "asopozala/mushroom-house-ace-step-music-studio",
+              "route": "turbo",
+              "batch_size": 3,
+              "timestamp": 1797508338.005663,
+              "audio": {
+                "format": "flac",
+                "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-thursday/main/studio_batch_31dc58449ede4ab9/track_03_the_wolves_appear_without_a_sound/variation_01/da0158c9-fab9-9ce6-809f-521f7c70a9a9.flac"
+              },
+              "downloads": [
+                {
+                  "format": "flac",
+                  "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-thursday/main/studio_batch_31dc58449ede4ab9/track_03_the_wolves_appear_without_a_sound/variation_01/da0158c9-fab9-9ce6-809f-521f7c70a9a9.flac"
+                }
+              ],
+              "filename": "da0158c9-fab9-9ce6-809f-521f7c70a9a9"
+            },
+            {
+              "id": "studio_batch_31dc58449ede4ab9/track_03_the_wolves_appear_without_a_sound/1/19d7637f-02aa-03e8-3a73-0616be8003ff.flac",
+              "model": "ACE-Step 1.5 · Turbo",
+              "generation_turn": 1,
+              "notebook": "asopozala/mushroom-house-ace-step-music-studio",
+              "route": "turbo",
+              "batch_size": 3,
+              "timestamp": 1797508338.005663,
+              "audio": {
+                "format": "flac",
+                "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-thursday/main/studio_batch_31dc58449ede4ab9/track_03_the_wolves_appear_without_a_sound/variation_01/19d7637f-02aa-03e8-3a73-0616be8003ff.flac"
+              },
+              "downloads": [
+                {
+                  "format": "flac",
+                  "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-thursday/main/studio_batch_31dc58449ede4ab9/track_03_the_wolves_appear_without_a_sound/variation_01/19d7637f-02aa-03e8-3a73-0616be8003ff.flac"
+                }
+              ],
+              "filename": "19d7637f-02aa-03e8-3a73-0616be8003ff"
+            },
+            {
+              "id": "studio_batch_31dc58449ede4ab9/track_03_the_wolves_appear_without_a_sound/1/753ed732-6b10-fc06-17ca-8f4115b7a121.flac",
+              "model": "ACE-Step 1.5 · Turbo",
+              "generation_turn": 1,
+              "notebook": "asopozala/mushroom-house-ace-step-music-studio",
+              "route": "turbo",
+              "batch_size": 3,
+              "timestamp": 1797508338.005663,
+              "audio": {
+                "format": "flac",
+                "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-thursday/main/studio_batch_31dc58449ede4ab9/track_03_the_wolves_appear_without_a_sound/variation_01/753ed732-6b10-fc06-17ca-8f4115b7a121.flac"
+              },
+              "downloads": [
+                {
+                  "format": "flac",
+                  "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-thursday/main/studio_batch_31dc58449ede4ab9/track_03_the_wolves_appear_without_a_sound/variation_01/753ed732-6b10-fc06-17ca-8f4115b7a121.flac"
+                }
+              ],
+              "filename": "753ed732-6b10-fc06-17ca-8f4115b7a121"
+            }
+          ]
+        },
+        {
+          "id": "flicker_and_the_wolves_at_the_end_of_blue_hour/track_04_no_one_moves_in_the_forest/368aa90d86fda6d0",
+          "title": "Track 04 No One Moves In The Forest",
+          "order": 4,
+          "prompt": "Minimal cinematic tension instrumental, 52 BPM, expressive solo cello, sustained low string ensemble, distant glass harmonics and deep analog synthesizer pads. A repeating two-note motif separated by long silences, unresolved minor-second intervals, extremely slow harmonic changes, restrained bow tremolos, intense stillness without sudden attacks, no drums, no vocals.",
+          "recordings": [
+            {
+              "id": "studio_batch_31dc58449ede4ab9/track_04_no_one_moves_in_the_forest/1/e2115147-8e6b-374c-7b5f-88db768c89c9.flac",
+              "model": "ACE-Step 1.5 · Turbo",
+              "generation_turn": 1,
+              "notebook": "asopozala/mushroom-house-ace-step-music-studio",
+              "route": "turbo",
+              "batch_size": 3,
+              "timestamp": 1797508338.005663,
+              "audio": {
+                "format": "flac",
+                "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-thursday/main/studio_batch_31dc58449ede4ab9/track_04_no_one_moves_in_the_forest/variation_01/e2115147-8e6b-374c-7b5f-88db768c89c9.flac"
+              },
+              "downloads": [
+                {
+                  "format": "flac",
+                  "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-thursday/main/studio_batch_31dc58449ede4ab9/track_04_no_one_moves_in_the_forest/variation_01/e2115147-8e6b-374c-7b5f-88db768c89c9.flac"
+                }
+              ],
+              "filename": "e2115147-8e6b-374c-7b5f-88db768c89c9"
+            },
+            {
+              "id": "studio_batch_31dc58449ede4ab9/track_04_no_one_moves_in_the_forest/1/4befb0a1-b61e-2ec7-628b-6376fb059dc2.flac",
+              "model": "ACE-Step 1.5 · Turbo",
+              "generation_turn": 1,
+              "notebook": "asopozala/mushroom-house-ace-step-music-studio",
+              "route": "turbo",
+              "batch_size": 3,
+              "timestamp": 1797508338.005663,
+              "audio": {
+                "format": "flac",
+                "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-thursday/main/studio_batch_31dc58449ede4ab9/track_04_no_one_moves_in_the_forest/variation_01/4befb0a1-b61e-2ec7-628b-6376fb059dc2.flac"
+              },
+              "downloads": [
+                {
+                  "format": "flac",
+                  "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-thursday/main/studio_batch_31dc58449ede4ab9/track_04_no_one_moves_in_the_forest/variation_01/4befb0a1-b61e-2ec7-628b-6376fb059dc2.flac"
+                }
+              ],
+              "filename": "4befb0a1-b61e-2ec7-628b-6376fb059dc2"
+            },
+            {
+              "id": "studio_batch_31dc58449ede4ab9/track_04_no_one_moves_in_the_forest/1/c29bd4b1-57bf-d7cc-fd57-b44f4fab5dfb.flac",
+              "model": "ACE-Step 1.5 · Turbo",
+              "generation_turn": 1,
+              "notebook": "asopozala/mushroom-house-ace-step-music-studio",
+              "route": "turbo",
+              "batch_size": 3,
+              "timestamp": 1797508338.005663,
+              "audio": {
+                "format": "flac",
+                "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-thursday/main/studio_batch_31dc58449ede4ab9/track_04_no_one_moves_in_the_forest/variation_01/c29bd4b1-57bf-d7cc-fd57-b44f4fab5dfb.flac"
+              },
+              "downloads": [
+                {
+                  "format": "flac",
+                  "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-thursday/main/studio_batch_31dc58449ede4ab9/track_04_no_one_moves_in_the_forest/variation_01/c29bd4b1-57bf-d7cc-fd57-b44f4fab5dfb.flac"
+                }
+              ],
+              "filename": "c29bd4b1-57bf-d7cc-fd57-b44f4fab5dfb"
+            }
+          ]
+        },
+        {
+          "id": "flicker_and_the_wolves_at_the_end_of_blue_hour/track_05_the_heartbeat_beneath_the_red_fur/5415710081766015",
+          "title": "Track 05 The Heartbeat Beneath The Red Fur",
+          "order": 5,
+          "prompt": "Dark emotional thriller soundtrack instrumental, 60 BPM, intimate solo cello, low pulsing synthesizer bass, muted violins and distant resonant drones. Soft heartbeat-like double pulses, hesitant descending cello melody, gradually tightening minor harmonies, slow rising tension, smooth legato textures, restrained dynamics, no aggressive percussion, no vocals.",
+          "recordings": [
+            {
+              "id": "studio_batch_31dc58449ede4ab9/track_05_the_heartbeat_beneath_the_red_fur/1/0c2d3b79-1733-8f6e-e572-28fe84a9f8f6.flac",
+              "model": "ACE-Step 1.5 · Turbo",
+              "generation_turn": 1,
+              "notebook": "asopozala/mushroom-house-ace-step-music-studio",
+              "route": "turbo",
+              "batch_size": 3,
+              "timestamp": 1797508338.005663,
+              "audio": {
+                "format": "flac",
+                "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-thursday/main/studio_batch_31dc58449ede4ab9/track_05_the_heartbeat_beneath_the_red_fur/variation_01/0c2d3b79-1733-8f6e-e572-28fe84a9f8f6.flac"
+              },
+              "downloads": [
+                {
+                  "format": "flac",
+                  "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-thursday/main/studio_batch_31dc58449ede4ab9/track_05_the_heartbeat_beneath_the_red_fur/variation_01/0c2d3b79-1733-8f6e-e572-28fe84a9f8f6.flac"
+                }
+              ],
+              "filename": "0c2d3b79-1733-8f6e-e572-28fe84a9f8f6"
+            },
+            {
+              "id": "studio_batch_31dc58449ede4ab9/track_05_the_heartbeat_beneath_the_red_fur/1/8b812ad1-b080-7b6e-719e-5b93a3beba79.flac",
+              "model": "ACE-Step 1.5 · Turbo",
+              "generation_turn": 1,
+              "notebook": "asopozala/mushroom-house-ace-step-music-studio",
+              "route": "turbo",
+              "batch_size": 3,
+              "timestamp": 1797508338.005663,
+              "audio": {
+                "format": "flac",
+                "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-thursday/main/studio_batch_31dc58449ede4ab9/track_05_the_heartbeat_beneath_the_red_fur/variation_01/8b812ad1-b080-7b6e-719e-5b93a3beba79.flac"
+              },
+              "downloads": [
+                {
+                  "format": "flac",
+                  "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-thursday/main/studio_batch_31dc58449ede4ab9/track_05_the_heartbeat_beneath_the_red_fur/variation_01/8b812ad1-b080-7b6e-719e-5b93a3beba79.flac"
+                }
+              ],
+              "filename": "8b812ad1-b080-7b6e-719e-5b93a3beba79"
+            },
+            {
+              "id": "studio_batch_31dc58449ede4ab9/track_05_the_heartbeat_beneath_the_red_fur/1/5c49e14d-01a1-8bc8-6603-56ea0718433f.flac",
+              "model": "ACE-Step 1.5 · Turbo",
+              "generation_turn": 1,
+              "notebook": "asopozala/mushroom-house-ace-step-music-studio",
+              "route": "turbo",
+              "batch_size": 3,
+              "timestamp": 1797508338.005663,
+              "audio": {
+                "format": "flac",
+                "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-thursday/main/studio_batch_31dc58449ede4ab9/track_05_the_heartbeat_beneath_the_red_fur/variation_01/5c49e14d-01a1-8bc8-6603-56ea0718433f.flac"
+              },
+              "downloads": [
+                {
+                  "format": "flac",
+                  "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-thursday/main/studio_batch_31dc58449ede4ab9/track_05_the_heartbeat_beneath_the_red_fur/variation_01/5c49e14d-01a1-8bc8-6603-56ea0718433f.flac"
+                }
+              ],
+              "filename": "5c49e14d-01a1-8bc8-6603-56ea0718433f"
+            }
+          ]
+        },
+        {
+          "id": "flicker_and_the_wolves_at_the_end_of_blue_hour/track_06_the_moon_does_not_reveal_what_happens_next/942074e7ccf6ccc2",
+          "title": "Track 06 The Moon Does Not Reveal What Happens Next",
+          "order": 6,
+          "prompt": "Mysterious cinematic ambient orchestral instrumental, 56 BPM, deep solo cello, muted string ensemble, distant French horn, warm low synthesizer drones and delicate high violin harmonics. A fragile ascending three-note melody suspended above unresolved dark harmonies, subtle tension between consonance and dissonance, slow atmospheric expansion, long fading resonance without final resolution, no drums, no sharp attacks, no vocals.",
+          "recordings": [
+            {
+              "id": "studio_batch_31dc58449ede4ab9/track_06_the_moon_does_not_reveal_what_happens_next/1/7a93f5e9-d79e-71b2-fb5d-95dc017bff30.flac",
+              "model": "ACE-Step 1.5 · Turbo",
+              "generation_turn": 1,
+              "notebook": "asopozala/mushroom-house-ace-step-music-studio",
+              "route": "turbo",
+              "batch_size": 3,
+              "timestamp": 1797508338.005663,
+              "audio": {
+                "format": "flac",
+                "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-thursday/main/studio_batch_31dc58449ede4ab9/track_06_the_moon_does_not_reveal_what_happens_next/variation_01/7a93f5e9-d79e-71b2-fb5d-95dc017bff30.flac"
+              },
+              "downloads": [
+                {
+                  "format": "flac",
+                  "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-thursday/main/studio_batch_31dc58449ede4ab9/track_06_the_moon_does_not_reveal_what_happens_next/variation_01/7a93f5e9-d79e-71b2-fb5d-95dc017bff30.flac"
+                }
+              ],
+              "filename": "7a93f5e9-d79e-71b2-fb5d-95dc017bff30"
+            },
+            {
+              "id": "studio_batch_31dc58449ede4ab9/track_06_the_moon_does_not_reveal_what_happens_next/1/12af6457-4691-7215-ee71-527f94fb9819.flac",
+              "model": "ACE-Step 1.5 · Turbo",
+              "generation_turn": 1,
+              "notebook": "asopozala/mushroom-house-ace-step-music-studio",
+              "route": "turbo",
+              "batch_size": 3,
+              "timestamp": 1797508338.005663,
+              "audio": {
+                "format": "flac",
+                "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-thursday/main/studio_batch_31dc58449ede4ab9/track_06_the_moon_does_not_reveal_what_happens_next/variation_01/12af6457-4691-7215-ee71-527f94fb9819.flac"
+              },
+              "downloads": [
+                {
+                  "format": "flac",
+                  "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-thursday/main/studio_batch_31dc58449ede4ab9/track_06_the_moon_does_not_reveal_what_happens_next/variation_01/12af6457-4691-7215-ee71-527f94fb9819.flac"
+                }
+              ],
+              "filename": "12af6457-4691-7215-ee71-527f94fb9819"
+            },
+            {
+              "id": "studio_batch_31dc58449ede4ab9/track_06_the_moon_does_not_reveal_what_happens_next/1/90ff8f2c-d913-b33b-89d1-90ca6b13a13c.flac",
+              "model": "ACE-Step 1.5 · Turbo",
+              "generation_turn": 1,
+              "notebook": "asopozala/mushroom-house-ace-step-music-studio",
+              "route": "turbo",
+              "batch_size": 3,
+              "timestamp": 1797508338.005663,
+              "audio": {
+                "format": "flac",
+                "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-thursday/main/studio_batch_31dc58449ede4ab9/track_06_the_moon_does_not_reveal_what_happens_next/variation_01/90ff8f2c-d913-b33b-89d1-90ca6b13a13c.flac"
+              },
+              "downloads": [
+                {
+                  "format": "flac",
+                  "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-thursday/main/studio_batch_31dc58449ede4ab9/track_06_the_moon_does_not_reveal_what_happens_next/variation_01/90ff8f2c-d913-b33b-89d1-90ca6b13a13c.flac"
+                }
+              ],
+              "filename": "90ff8f2c-d913-b33b-89d1-90ca6b13a13c"
+            }
+          ]
+        }
+      ]
     }
   ]
 }
